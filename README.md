@@ -1,0 +1,2 @@
+# FOTO
+FOTO VE VİDE O
